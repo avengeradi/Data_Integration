@@ -1,0 +1,37 @@
+[
+  {
+    "age_code": 1,
+    "age_label": "Under 18",
+    "age_sort_order": 1
+  },
+  {
+    "age_code": 18,
+    "age_label": "18-24",
+    "age_sort_order": 2
+  },
+  {
+    "age_code": 25,
+    "age_label": "25-34",
+    "age_sort_order": 3
+  },
+  {
+    "age_code": 35,
+    "age_label": "35-44",
+    "age_sort_order": 4
+  },
+  {
+    "age_code": 45,
+    "age_label": "45-49",
+    "age_sort_order": 5
+  },
+  {
+    "age_code": 50,
+    "age_label": "50-55",
+    "age_sort_order": 6
+  },
+  {
+    "age_code": 56,
+    "age_label": "56+",
+    "age_sort_order": 7
+  }
+]

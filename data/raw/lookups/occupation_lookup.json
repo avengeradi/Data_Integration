@@ -1,0 +1,107 @@
+[
+  {
+    "occupation_code": 0,
+    "occupation_label": "other / not specified",
+    "sector": "Other"
+  },
+  {
+    "occupation_code": 1,
+    "occupation_label": "academic/educator",
+    "sector": "Education & Research"
+  },
+  {
+    "occupation_code": 2,
+    "occupation_label": "artist",
+    "sector": "Creative & Media"
+  },
+  {
+    "occupation_code": 3,
+    "occupation_label": "clerical/admin",
+    "sector": "Business & Admin"
+  },
+  {
+    "occupation_code": 4,
+    "occupation_label": "college/grad student",
+    "sector": "Student"
+  },
+  {
+    "occupation_code": 5,
+    "occupation_label": "customer service",
+    "sector": "Services"
+  },
+  {
+    "occupation_code": 6,
+    "occupation_label": "doctor/health care",
+    "sector": "Healthcare"
+  },
+  {
+    "occupation_code": 7,
+    "occupation_label": "executive/managerial",
+    "sector": "Business & Admin"
+  },
+  {
+    "occupation_code": 8,
+    "occupation_label": "farmer",
+    "sector": "Agriculture"
+  },
+  {
+    "occupation_code": 9,
+    "occupation_label": "homemaker",
+    "sector": "Other"
+  },
+  {
+    "occupation_code": 10,
+    "occupation_label": "K-12 student",
+    "sector": "Student"
+  },
+  {
+    "occupation_code": 11,
+    "occupation_label": "lawyer",
+    "sector": "Legal"
+  },
+  {
+    "occupation_code": 12,
+    "occupation_label": "programmer",
+    "sector": "STEM & Tech"
+  },
+  {
+    "occupation_code": 13,
+    "occupation_label": "retired",
+    "sector": "Other"
+  },
+  {
+    "occupation_code": 14,
+    "occupation_label": "sales/marketing",
+    "sector": "Business & Admin"
+  },
+  {
+    "occupation_code": 15,
+    "occupation_label": "scientist",
+    "sector": "STEM & Tech"
+  },
+  {
+    "occupation_code": 16,
+    "occupation_label": "self-employed",
+    "sector": "Business & Admin"
+  },
+  {
+    "occupation_code": 17,
+    "occupation_label": "technician/engineer",
+    "sector": "STEM & Tech"
+  },
+  {
+    "occupation_code": 18,
+    "occupation_label": "tradesman/craftsman",
+    "sector": "Trades"
+  },
+  {
+    "occupation_code": 19,
+    "occupation_label": "unemployed",
+    "sector": "Other"
+  },
+  {
+    "occupation_code": 20,
+    "occupation_label": "writer",
+    "sector": "Creative & Media"
+  }
+]
